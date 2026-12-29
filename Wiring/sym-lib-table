@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Birdie")(type "KiCad")(uri "${KIPRJMOD}/Birdie.kicad_sym")(options "")(descr ""))
+)

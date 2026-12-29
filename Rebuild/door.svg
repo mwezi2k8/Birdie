@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="1100" height="650" role="img" aria-labelledby="title desc">
+<title id="title">Birdie V2 • Side door and wing bands</title>
+<desc id="desc">Reconstruction showing band guides outside a 422 mm opening, two mirrored servos and a low hinge. All stations are from the nose in millimetres.</desc>
+<rect width="1100" height="650" rx="15" fill="#f5f8fa" />
+<text x="40" y="38" font-family="Arial,sans-serif" font-size="15" fill="#23625b" font-weight="bold" letter-spacing="1.7">BIRDIE   /   V2 RECONSTRUCTION     •     ALL DIMENSIONS IN mm</text>
+<text x="40" y="78" font-family="Arial,sans-serif" font-size="29" fill="#18304b" font-weight="bold">Where the bands pass the door</text>
+<text x="40" y="113" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Side view   /   x increases from the firewall towards the tail</text>
+<path d="M120 190 H980 V296 H120Z" fill="#d7e6f4" stroke="#496780" />
+<path d="M385 190 V185 L460 164 L645 185 H685 V190Z" fill="#f2c443" stroke="#997528" />
+<text x="535" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Wing 265–565</text>
+<rect x="259" y="210" width="422" height="81" rx="2" fill="#f8bd80" stroke="#ad5d13" stroke-width="2" />
+<path d="M275 211 V291 M665 211 V291" stroke="#7b91a2" stroke-width="1.4" stroke-dasharray="5 4" />
+<path d="M239 190 V298 M701 190 V298" stroke="#197766" stroke-width="10" />
+<path d="M259 291 H681" stroke="#ad5d13" stroke-width="4" />
+<text x="470" y="243" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#18304b" font-weight="bold">Opening 139–561</text>
+<text x="470" y="269" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#18304b">Bottom hinge • 422 wide</text>
+<path d="M239 185 V152 H160 M701 185 V152 H789" stroke="#496780" stroke-width="1.6" fill="none" />
+<text x="153" y="157" text-anchor="end" font-family="Arial,sans-serif" font-size="18" fill="#18304b">119</text><text x="796" y="157" font-family="Arial,sans-serif" font-size="18" fill="#18304b">581</text>
+<text x="55" y="248" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Nose</text><text x="996" y="248" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Tail</text>
+<path d="M265 297 V320 H193 M675 297 V320 H748" stroke="#496780" stroke-width="1.6" fill="none" />
+<text x="185" y="326" text-anchor="end" font-family="Arial,sans-serif" font-size="16" fill="#18304b">CH5 at 145</text><text x="756" y="326" font-family="Arial,sans-serif" font-size="16" fill="#18304b">CH6 at 555</text>
+<text x="470" y="326" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Inside faces of frames 155–545</text>
+<path d="M40 352 H1060" stroke="#bfced9" />
+<text x="40" y="388" font-family="Arial,sans-serif" font-size="15" fill="#23625b" font-weight="bold" letter-spacing="1.7">LINKAGE   /   SCHEMATIC END VIEW</text>
+<rect x="95" y="432" width="126" height="75" rx="4" fill="#223957" />
+<text x="115" y="461" font-family="Arial,sans-serif" font-size="18" fill="white" font-weight="bold">MG90S</text>
+<path d="M312 416 V570" stroke="#d5802e" stroke-width="16" />
+<path d="M312 570 H476" stroke="#d5802e" stroke-width="13" stroke-dasharray="9 6" opacity=".55" />
+<path d="M312 416 A154 154 0 0 1 466 570" fill="none" stroke="#ba671b" stroke-width="2" stroke-dasharray="5 6" />
+<path d="M306 512 L266 532 L306 552Z" fill="#734525" />
+<path d="M190 481 L176 548" stroke="#819bae" stroke-width="12" />
+<path d="M176 548 L266 532" stroke="#19304b" stroke-width="5" />
+<circle cx="190" cy="481" r="6" fill="#fefefe" stroke="#192f49" stroke-width="3" /><circle cx="176" cy="548" r="6" fill="#fefefe" stroke="#192f49" stroke-width="3" /><circle cx="266" cy="532" r="6" fill="#fefefe" stroke="#192f49" stroke-width="3" /><circle cx="312" cy="570" r="7" fill="#fefefe" stroke="#192f49" stroke-width="3" />
+<text x="210" y="582" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Pushrod</text>
+<text x="312" y="611" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Hinge</text>
+<text x="404" y="438" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Closed</text><text x="410" y="601" font-family="Arial,sans-serif" font-size="16" fill="#18304b">Open</text>
+<text x="540" y="388" font-family="Arial,sans-serif" font-size="15" fill="#23625b" font-weight="bold" letter-spacing="1.7">FIT CHECK   /   PROP REMOVED</text>
+<text x="540" y="426" font-family="Arial,sans-serif" font-size="18" fill="#18304b" font-weight="bold">20 mm from guide centre to opening</text>
+<text x="540" y="454" font-family="Arial,sans-serif" font-size="18" fill="#18304b">A 10 mm band centred on each guide leaves 15 mm</text>
+<text x="540" y="480" font-family="Arial,sans-serif" font-size="18" fill="#18304b">at each end before the band moves under tension.</text>
+<text x="540" y="526" font-family="Arial,sans-serif" font-size="18" fill="#18304b" font-weight="bold">Both arms must open the same panel together.</text>
+<text x="540" y="554" font-family="Arial,sans-serif" font-size="18" fill="#18304b">Check the whole swing with the wing strapped on.</text>
+<text x="540" y="580" font-family="Arial,sans-serif" font-size="18" fill="#18304b">Stop for rubbing, twisting or a stalled servo.</text>
+<text x="540" y="620" font-family="Arial,sans-serif" font-size="16" fill="#18304b">These positions are for the rebuild. Verify on the bench.</text>
+</svg>

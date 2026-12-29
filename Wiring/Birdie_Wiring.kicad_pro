@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "filename": "Birdie_Wiring.kicad_pro",
+    "version": 1
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "db06160b-2df3-50b9-a843-96b8d8a693b7",
+      ""
+    ]
+  ],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "boards": [],
+  "text_variables": {}
+}
